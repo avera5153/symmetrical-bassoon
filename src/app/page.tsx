@@ -7,6 +7,7 @@ import {
   QueryClient,
   QueryClientProvider,
 } from "@tanstack/react-query";
+import Backgroundcolor from "../Components/background";
 import Searchbar from "../Components/searchbar";
 
 const queryClient = new QueryClient();
@@ -20,13 +21,8 @@ const queryClient = new QueryClient();
 export default function Home() {
   return (
     <QueryClientProvider client={queryClient}>
-      <div
-        style={
-          {
-            // Example: backgroundColor: "gray",
-          }
-        }
-      >
+      <div>
+        <Backgroundcolor />
         <Searchbar />
       </div>
       {"hello Daviel :)"}
